@@ -17,6 +17,7 @@
   const rerun = document.getElementById('rerunCityScan');
   const traceLayer = document.getElementById('traceLayer');
   const sectors = [
+    { key: 'CASINO', name: 'CASINO-C03', message: 'MOVEMENT OUTSIDE CASINO / POSSIBLE TIFF SIGHTING. VISUAL ID INCONCLUSIVE.' },
     { key: 'HARMONY', name: 'HARMONY-R02', message: 'RADIO TOWER / TIFF SIGNAL FRAGMENT REGISTERED. FACIAL ID: UNVERIFIED.' },
     { key: 'VINEWOOD', name: 'VINEWOOD-V07', message: 'OLDER VINEWOOD SIGN INTERCEPT INDEXED. CAMERAS RE-SCANNED; NO VERIFIED MATCH.' },
     { key: 'DOWNTOWN', name: 'LOS-SANTOS-C12', message: 'URBAN FACE GEOMETRY PASS COMPLETE. CANDIDATES REJECTED OR INCONCLUSIVE.' },
@@ -51,7 +52,7 @@
     cursor = (cursor + 1) % sectors.length;
     pass += 1;
     const active = sectors[cursor];
-    const isCandidate = pass % 6 === 0 && cursor !== 0;
+    const isCandidate = cursor === 0 || (pass % 6 === 0 && cursor !== 1);
     passNode.textContent = String(pass).padStart(3, '0');
     if (stateNode) stateNode.textContent = isCandidate ? 'CANDIDATE / UNVERIFIED' : 'RUNNING // MULTI-SECTOR';
     if (matchNode) matchNode.textContent = '00';
@@ -61,10 +62,10 @@
       card.classList.toggle('is-candidate', focused && isCandidate);
       const status = card.querySelector('[data-sweep-result]');
       const indicator = card.querySelector('.feed-live');
-      if (indicator) indicator.textContent = focused ? '● ANALYSING' : (index === 0 ? '● SIGNAL' : '● SCANNING');
+      if (indicator) indicator.textContent = focused ? '● ANALYSING' : (index === 0 ? '● MOVEMENT' : index === 1 ? '● SIGNAL' : '● SCANNING');
       if (status) {
         if (focused && isCandidate) status.textContent = 'POSSIBLE FACE / ID UNVERIFIED';
-        else if (focused && index === 0) status.textContent = 'TOWER SIGNAL / FACE NOT VERIFIED';
+        else if (focused && index === 1) status.textContent = 'TOWER SIGNAL / FACE NOT VERIFIED';
         else status.textContent = statuses[(pass + index) % statuses.length];
       }
     });
@@ -92,7 +93,7 @@
     const active = inArchive();
     if (active && !shown) {
       shown = true;
-      log('[HARMONY-R02] NEW SIGNAL DETECTED / LAST SCAN: RADIO TOWER / TIFFY LOU.');
+      log('[CASINO-C03] MOVEMENT FLAGGED OUTSIDE CASINO // POSSIBLE TIFF // FACE MATCH INCONCLUSIVE.');
       scan();
     }
     if (!active) shown = false;
