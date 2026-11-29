@@ -30,11 +30,13 @@ window.ARCHIVE_RECORDS = [
       ['L11','Unrecognised connection','Delilah later appeared in the same motorcycle club as Tiff but did not remember her. Tiff withdrew from the relationship for a period.'],
       ['L12','Unconfirmed colour signal','A recent surveillance pattern placed Delilah in yellow repeatedly. The colour no longer appears in newer sightings. No meaning has been established.', 'CORTEX: “Yellow was easy to follow. Now there is nothing consistent. Is it coincidence, or a warning?”'],
       ['L13','Earlier signal // Vinewood Sign','SUB-TIFF: PRIOR SIGNAL RECORDED. Earlier marker: Vinewood Sign. Connection dropped before a sustained fix could be obtained; no meeting with Delilah confirmed.', 'CORTEX: “Vinewood Sign. The first trace in too long. And then nothing. Do not lose it again.”'],
-      ['L14','Harmony Radio Tower / new signal','Tiff-associated signal registered near Harmony Radio Tower. Camera scans broadened across the city; facial correlation has no confirmed match.', 'CORTEX: “Vinewood, then Harmony. Double the scans. I need a face, not another dead signal.”']
+      ['L14','Harmony Radio Tower / new signal','Tiff-associated signal registered near Harmony Radio Tower. Camera scans broadened across the city; facial correlation has no confirmed match.', 'CORTEX: “Vinewood, then Harmony. Double the scans. I need a face, not another dead signal.”'],
+      ['L15','Casino perimeter / motion alert','A street camera flagged movement outside the casino. Silhouette resemblance to Tiff: possible, not verified. Facial correlation inconclusive and no active position recovered.', 'CORTEX: “A shadow outside the casino. It might be her. I need another frame.”']
     ],
     links:[['SUB-TIFF','TIFFY LOU','Missing primary target'],['SUB-DELILAH','DELILAH GRACE','Live surveillance signal'],['CASE-BLACKVEIN','BLACK VEIN','Unexplained survival'],['CASE-VEIL','VEIL','Possible rival tracking system'],['SUB-RICK','RICK GNORC','Tiff’s partner / location unconfirmed']],
     questions:['Was the figure outside the casino Tiff, and where did that figure go?','Probability of renewed Delilah–Tiff contact?','Did the repeated yellow clothing carry any meaning?','Why did Tiff survive the lethal Black Vein mismatch?','Who administered Black Vein to Tiff?','Who took Delilah after the manor raid?','What explains Delilah’s survival and memory loss?','Veil data unavailable: potential Tiff position?'],
     intercepts:[
+      ['C03 // UNCONFIRMED VISUAL','CORTEX // CAMERA INDEX','MOVEMENT DETECTED // OUTSIDE CASINO // POSSIBLE TIFF // FACIAL MATCH: INCONCLUSIVE // ID NOT VERIFIED'],
       ['CITYWIDE SCAN ORDER','CORTEX // PRIVATE','HARMONY RADIO TOWER // NEW TIFF SIGNAL // CAMERA ARRAY EXPANDED // FACE MATCH: UNVERIFIED'],
       ['PERSONAL MEMO / UNSENT','CORTEX // PRIVATE', 'Vinewood, then Harmony. Now movement outside the casino. A shape, no face. I cannot call it Tiff. Not yet.'],
       ['SURVEILLANCE NOTE','CORTEX // UNSENT', 'Delilah is visible. Tiff left two markers: Vinewood Sign, then Harmony Radio Tower. No live position. Friends find their way back to each other. I only need that to happen once.'],
@@ -62,11 +64,13 @@ window.ARCHIVE_RECORDS = [
       ['T07','Abduction injuries','A figure linked to Delilah’s past abducted Tiff to hurt Delilah. Violence during captivity caused injuries requiring extensive treatment.'],
       ['T08','Black Vein mismatch','An incompatible / lethal Black Vein dose was reportedly administered. Against expected outcomes, Tiff survived.', 'CORTEX: “A lethal dose. A living patient. The blood holds the contradiction.”'],
       ['T09','Earlier signal // Vinewood Sign','ARCHIVED INTERCEPT: SIGNAL FOUND // PRIOR MARKER VINEWOOD SIGN. Signal disconnected before a sustained fix. Tiff’s current address and Rick’s location remain unknown.', 'CORTEX: “A location. Finally. Not a person, not a sample. Just a moment before the trail went cold.”'],
-      ['T10','Harmony Radio Tower / signal reacquired','Latest trace: Tiff-associated signal at Harmony Radio Tower. Optical scans expanded across Los Santos and Blaine County. No current location or verified facial ID.', 'CORTEX: “Harmony. Second trace. Search every camera in the city.”']
+      ['T10','Harmony Radio Tower / signal reacquired','Latest trace: Tiff-associated signal at Harmony Radio Tower. Optical scans expanded across Los Santos and Blaine County. No current location or verified facial ID.', 'CORTEX: “Harmony. Second trace. Search every camera in the city.”'],
+      ['T11','Possible casino sighting','Movement outside the casino prompted an unconfirmed visual alert. No verified facial match or direct observation proves the figure is Tiff.', 'CORTEX: “Do not call it her until I see her face.”']
     ],
     links:[['SUB-DELILAH','DELILAH GRACE','Best friend / live signal'],['SUB-RICK','RICK GNORC','Partner / whereabouts unclear'],['CASE-BLACKVEIN','BLACK VEIN','Survival anomaly'],['TFD-COMB','JOINT CASE','Cortex surveillance file'],['CASE-VEIL','PROJECT VEIL','Possible contact route']],
     questions:['What biological factor allowed Tiff to survive lethal Black Vein?','Where did Tiff go after the Harmony Radio Tower intercept?','Did she know which strain was used?','Has she had recent contact with Delilah?','What does Rick’s tracking program know about her?'],
     intercepts:[
+      ['CASINO / MOTION ALERT 003','CORTEX // PRIVATE','POSSIBLE TIFF SIGHTING // OUTSIDE CASINO // IMAGE DEGRADED // POSITIVE MATCH: NONE'],
       ['HARMONY TOWER / INTERCEPT 002','CORTEX // SIGNAL REGISTER','NEW SIGNAL DETECTED / LAST SCAN: HARMONY RADIO TOWER / FACE SEARCH ACTIVE / POSITIVE MATCH: NONE'],
       ['UNSENT MEMO','CORTEX // PRIVATE', 'Everyone else became a trail. She became a blank space.'],
       ['SAMPLE REQUEST','LAB / PRIORITY RED', 'TIFFY LOU // BLOOD SAMPLE REQUIRED // NO SAMPLE SECURED'],
@@ -94,11 +98,13 @@ window.ARCHIVE_RECORDS = [
       ['D07','Resurfacing','Delilah reappeared in the same motorcycle club as Tiff and did not recognise their shared past. Latest memory status UNKNOWN.'],
       ['D08','Yellow pattern','Repeated yellow clothing in older observations; later observations no longer show that preference.', 'CORTEX: “She stopped wearing yellow. No address. No confirmed reunion. The Vinewood marker tells me nothing about Delilah.”'],
       ['D09','Observation continues','Passive Delilah surveillance continues. Signals appeared at Vinewood Sign and, more recently, Harmony Radio Tower. No reunion or direct contact has been verified.'],
-      ['D10','Camera coverage expanded','After the new Harmony Radio Tower intercept, Cortex expanded citywide camera searches and simulated facial-correlation scans. No verified Tiff match or contact with Delilah.', 'CORTEX: “Two traces now. If she goes back to Delilah, I cannot miss it.”']
+      ['D10','Camera coverage expanded','After the new Harmony Radio Tower intercept, Cortex expanded citywide camera searches and simulated facial-correlation scans. No verified Tiff match or contact with Delilah.', 'CORTEX: “Two traces now. If she goes back to Delilah, I cannot miss it.”'],
+      ['D11','Casino motion alert','A possible Tiff sighting outside the casino is under review. The visual has not established a connection to Delilah Grace; her memory condition remains unknown.']
     ],
     links:[['SUB-TIFF','TIFFY LOU','Missing close friend'],['TFD-COMB','JOINT CASE','Shared history'],['CASE-BLACKVEIN','BLACK VEIN','Possible memory-erasure connection'],['CASE-VEIL','VEIL','Unconfirmed tracking overlap']],
     questions:['How did Delilah survive after being presumed dead?','Who caused the memory loss?','Was Black Vein involved in Delilah’s disappearance?','Why has the yellow clothing pattern ended?','Will she contact Tiff?','Does Delilah know she is being followed?'],
     intercepts:[
+      ['CASINO / CORRELATION REVIEW','CORTEX // PRIVATE','POSSIBLE TIFF AT CASINO // NO CONFIRMED CONNECTION TO DELILAH GRACE // CONTINUE OBSERVATION'],
       ['HARMONY / FACE SCAN','CORTEX // PERSONAL','LATEST TIFF MARKER: HARMONY RADIO TOWER // DELILAH SIGNAL SEPARATE // MEMORY STATUS: UNKNOWN'],
       ['OBSERVATION 06','CORTEX // PERSONAL', 'Yellow again. Same person, same uncertainty. The pattern keeps repeating.'],
       ['OBSERVATION 11','CORTEX // PERSONAL', 'No yellow today. Or the last few days. It is not proof of anything.'],
