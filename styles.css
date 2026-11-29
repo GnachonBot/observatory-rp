@@ -281,3 +281,31 @@ body:has(#breachLayer:not(.hidden)) .site-update-notice,
 body:has(#rebootLayer:not(.hidden)) .site-update-notice,
 body:has(#traceLayer:not(.hidden)) .site-update-notice{visibility:hidden}
 @media(prefers-reduced-motion:reduce){.site-update-notice,.site-update-led{animation:none}}
+
+
+/* V14 CASINO MOTION ALERT */
+.city-threat-alert{display:flex;align-items:center;gap:16px;padding:16px 20px;margin:16px 0 0;border:1px solid #9a4947;border-left:4px solid #d36c63;background:radial-gradient(ellipse at 10% 50%,#3d1b1a,#180e0e 68%,#0b0d0c);box-shadow:inset 0 0 35px #a82d2119,0 8px 35px #0009;color:#f1c5bb;position:relative;overflow:hidden}
+.city-threat-alert:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 0 60%,#b84c4919 70%,transparent 85%);animation:casinoThreatSweep 7s ease-in-out infinite}
+.city-threat-symbol{font-size:43px;line-height:1;color:#f1a69d;text-shadow:0 0 21px #ee5e4f88;animation:casinoThreatPulse 2.9s ease-in-out infinite;flex-shrink:0}
+.city-threat-copy{display:grid;gap:3px;min-width:0;flex:1}
+.city-threat-copy small{font:9px var(--mono);letter-spacing:.11em;color:#da8a7d}
+.city-threat-copy strong{font:normal clamp(17px,2.1vw,26px)/1.25 var(--display);letter-spacing:.05em;color:#ffcec6}
+.city-threat-copy span{font:10px/1.6 var(--mono);letter-spacing:.05em;color:#d6a49c}
+.city-threat-status{font:10px var(--mono);white-space:nowrap;letter-spacing:.07em;border:1px solid #9d5f58;padding:8px 10px;color:#f1b6af;background:#2c1211;animation:casinoThreatPulse 2.9s ease-in-out infinite}
+.city-feed-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.city-feed.feed-casino{border-color:#b87866;box-shadow:0 0 25px #963f3226;animation:casinoCameraBreathe 5s ease-in-out infinite}
+.city-feed.feed-casino .feed-meta{background:linear-gradient(110deg,#231a17,#141712)}
+.city-feed.feed-casino .feed-meta strong{color:#f1c2ab}
+.city-feed.feed-casino .face-result{color:#efb0a0}
+.city-feed.feed-casino .face-target{border-color:#efb0a8;box-shadow:0 0 16px #e8745b35;color:#ffd6c7}
+.city-feed.feed-casino .feed-live{color:#ffc5b1}
+.scenery-casino{background:radial-gradient(ellipse at 62% 30%,#7d5e43 0%,#34291f 27%,#131814 72%)}
+.scenery-casino:before{height:62%;bottom:0;left:9%;right:10%;background:linear-gradient(90deg,#151713 0 7%,transparent 7% 12%,#1c1914 12% 25%,transparent 25% 30%,#191d16 30% 45%,transparent 45% 56%,#24231b 56% 69%,transparent 69% 74%,#171814 74% 92%,transparent 92%),linear-gradient(0deg,#0a110e,#292921);clip-path:polygon(0 27%,8% 22%,9% 3%,24% 1%,24% 29%,30% 29%,31% 12%,57% 11%,57% 29%,70% 25%,71% 1%,88% 0,90% 26%,100% 32%,100% 100%,0 100%);filter:drop-shadow(0 -2px 3px #a4724255)}
+.scenery-casino .scene-structures{background:radial-gradient(ellipse at 70% 20%,#efb88638,transparent 35%),repeating-linear-gradient(90deg,transparent 0 14px,#e7b97713 14px 16px,transparent 16px 24px)}
+@keyframes casinoThreatPulse{0%,100%{opacity:1;filter:brightness(1)}50%{opacity:.63;filter:brightness(.76)}}
+@keyframes casinoCameraBreathe{0%,100%{box-shadow:0 0 8px #9e3b3620}50%{box-shadow:0 0 23px #ba43384a}}
+@keyframes casinoThreatSweep{0%,100%{transform:translateX(-90%)}50%{transform:translateX(100%)}}
+@media(max-width:1150px){.city-feed-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.city-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.city-feed.feed-casino{grid-column:span 2}.city-feed.feed-casino .city-feed-visual{height:160px}}
+@media(max-width:600px){.city-threat-alert{gap:9px;padding:12px}.city-threat-symbol{font-size:29px}.city-threat-copy strong{font-size:18px}.city-threat-copy span{font-size:9px}.city-threat-status{font-size:8px;padding:5px;white-space:normal;max-width:70px}.city-feed.feed-casino .city-feed-visual{height:125px}}
+@media(prefers-reduced-motion:reduce){.city-threat-alert:after,.city-threat-symbol,.city-threat-status,.city-feed.feed-casino{animation:none!important}}
