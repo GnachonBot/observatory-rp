@@ -147,7 +147,7 @@
     $('recordPanel').classList.toggle('is-redacted',redacted);
     $('recordPanel').innerHTML = `
       <div class="record-topline"><span><i class="signal-dot"></i> ${redacted?'SIGNAL REJECTED':'DECRYPTION PARTIAL'} / ${esc(r.id)}</span><span>OBSERVATORY // ${esc(r.category)}</span></div>
-      <div class="vault-intercept"><span>◉ CROSS-INDEX UPDATE // SUB-TIFF</span><strong>NEW SIGNAL DETECTED // HARMONY RADIO TOWER</strong><small>PRIOR: VINEWOOD SIGN // FACE SCANS ACTIVE // CURRENT POSITION UNKNOWN</small></div>
+      <div class="vault-intercept"><span>◉ CROSS-INDEX UPDATE // SUB-TIFF</span><strong>MOTION ALERT // CASINO PERIMETER</strong><small>PRIOR: VINEWOOD SIGN // FACE SCANS ACTIVE // CURRENT POSITION UNKNOWN</small></div>
       <div class="record-banner ${redacted?'withdrawn-banner':''}">
         <div class="banner-copy"><span class="banner-eyebrow">${redacted?'[ REMOVED FROM ACTIVE RECORDS ]':`ARCHIVE / ${esc(r.label).toUpperCase()} / ${esc(r.id)}`}</span><div class="banner-title-row"><h2 class="${redacted?'crossed-title':''}">${esc(r.name)}</h2><span class="archive-seal ${redacted?'red-seal':''}">${redacted?'VOID':r.completeness==='EMPTY'?'PENDING':'RECOVERED'}</span></div><p>${esc(r.excerpt)}</p><div class="banner-tags"><span>${esc(r.status)}</span><span>${esc(r.clearance)}</span><span>${esc(r.completeness)}</span></div></div>
         <div class="banner-art" aria-hidden="true"><div class="art-circle"></div><div class="art-cross"></div><div class="art-character">${redacted?'✕':r.kind==='case'?'◈':r.completeness==='EMPTY'?'?':'⌁'}</div><span>${esc(r.id)}</span></div>
