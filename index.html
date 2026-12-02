@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050505">
-  <meta name="observatory-release" content="v15">
+  <meta name="observatory-release" content="v16">
   <meta name="description" content="The Observatory classified intelligence archive and recovery gateway.">
-  <title>THE OBSERVATORY // SURVEILLANCE OFFLINE</title>
-  <link rel="stylesheet" href="styles.css?v=15">
+  <title>THE OBSERVATORY // CITYWIDE BLACKOUT</title>
+  <link rel="stylesheet" href="styles.css?v=16">
   <script defer src="data.js?v=14"></script>
   <script defer src="archive.js?v=14"></script>
   <script defer src="audio.js?v=12"></script>
@@ -15,37 +15,64 @@
   <script defer src="breach.js?v=12"></script>
   <script defer src="surveillance.js?v=14"></script>
   <script defer src="release-check.js?v=13"></script>
-  <script defer src="storm.js?v=15"></script>
+  <script defer src="storm.js?v=16"></script>
 </head>
 <body class="storm-outage">
-  <main id="stormOutage" class="storm-outage-layer" aria-labelledby="stormTitle">
+  <main id="stormOutage" class="storm-outage-layer storm-v16" aria-labelledby="stormTitle">
     <div id="stormSnow" class="storm-snow" aria-hidden="true"></div>
-    <div class="storm-fog" aria-hidden="true"></div>
-    <div class="storm-signal-beam" aria-hidden="true"></div>
-    <div class="storm-vignette" aria-hidden="true"></div>
-    <div class="storm-container">
-      <div class="storm-top-bar">
-        <div class="storm-identity"><span class="storm-identity-mark">◈</span><span>THE OBSERVATORY <small>CORTEX // PRIVATE SURVEILLANCE NETWORK</small></span></div>
-        <div class="storm-system-status"><i></i> GRID STATUS: OFFLINE</div>
-      </div>
+    <div class="storm-v16-blizzard" aria-hidden="true"></div>
+    <div class="storm-v16-cityline" aria-hidden="true"><div class="storm-v16-mast"></div></div>
+    <div class="storm-v16-vignette" aria-hidden="true"></div>
 
-      <div class="storm-alert-line"><span class="storm-alert-icon">⚠</span><span>SEVERE WEATHER ALERT // BLIZZARD CONDITIONS</span><span class="storm-alert-right">EMERGENCY PROTOCOL 09</span></div>
+    <div class="storm-v16-shell">
+      <header class="storm-v16-header">
+        <div class="storm-v16-brand"><span class="storm-v16-mark" aria-hidden="true">◈</span><span>THE OBSERVATORY<small>CORTEX // PRIVATE SIGNAL NETWORK</small></span></div>
+        <div class="storm-v16-header-status"><span class="storm-v16-blink" aria-hidden="true">●</span> NETWORK UNREACHABLE</div>
+      </header>
 
-      <div class="storm-hero">
-        <div class="storm-heading">
-          <span class="storm-kicker">SYSTEM FAULT 0xFROST // CONNECTION LOST</span>
-          <h1 id="stormTitle">SURVEILLANCE<br><em>OFFLINE.</em></h1>
-          <p>HEAVY SNOWSTORMS HAVE SEVERED THE CITY'S CAMERA NETWORK.</p>
-          <div class="storm-text-block">The Observatory cannot reach its surveillance relays. Radio interference, power failures and extreme snowfall have cut off all visual tracking. <strong>Cortex has lost the city.</strong></div>
-          <div class="storm-weather-chips"><span>◉ WEATHER: SEVERE</span><span>↯ UPLINKS: FAILED</span><span>◎ VISUAL ID: UNAVAILABLE</span></div>
+      <section class="storm-v16-main">
+        <div class="storm-v16-story">
+          <p class="storm-v16-eyebrow"><span>⚠</span> EMERGENCY PROTOCOL 09 <span class="storm-v16-separator">//</span> WHITEOUT CONDITIONS</p>
+          <p class="storm-v16-subsystem">ALL CITY CAMERA FEEDS <strong>OFFLINE</strong></p>
+          <h1 id="stormTitle">THE CITY<br>HAS GONE <em>DARK.</em></h1>
+          <p class="storm-v16-description">A violent snowstorm has severed Cortex's surveillance network. No cameras. No live positions. Nothing beyond the whiteout.</p>
+          <div class="storm-v16-metrics" aria-label="Outage status">
+            <div><span>CAMERAS</span><strong>00 <i>/ 05</i></strong></div>
+            <div><span>UPLINK</span><strong>0<i>%</i></strong></div>
+            <div><span>RESTORATION</span><strong class="storm-v16-unknown">UNKNOWN</strong></div>
+          </div>
+          <div class="storm-v16-actions">
+            <button id="stormOpenDiagnostics" type="button" aria-haspopup="dialog" aria-controls="stormDiagnostics">◈ VIEW NETWORK DIAGNOSTICS <span aria-hidden="true">↗</span></button>
+            <span>OUTAGE ACTIVE // CONNECTION SEVERED</span>
+          </div>
         </div>
-        <div class="storm-signal-panel" aria-hidden="true">
-          <div class="storm-antenna"><div class="storm-antenna-ring r1"></div><div class="storm-antenna-ring r2"></div><div class="storm-antenna-ring r3"></div><div class="storm-antenna-center">×</div></div>
-          <div class="storm-antenna-tag">NO SIGNAL<br><small>RADIO / OPTICAL / MIB LINK</small></div>
-        </div>
-      </div>
 
-      <div class="storm-status-grid" aria-label="Surveillance systems status">
+        <div class="storm-v16-primary-monitor" aria-hidden="true">
+          <div class="storm-v16-monitor-inner">
+            <div class="storm-v16-monitor-top"><span>◎ CCTV / MULTI-NODE</span><span>REC ●</span></div>
+            <div class="storm-v16-monitor-center"><div class="storm-v16-cross">×</div><strong>NO SIGNAL</strong><span>BLIZZARD INTERFERENCE</span></div>
+            <div class="storm-v16-monitor-foot"><span>FRAME: 000000</span><span>PACKETS LOST: 100%</span></div>
+          </div>
+          <p>LAST VISUAL // CASINO PERIMETER <span>UNCONFIRMED</span></p>
+        </div>
+      </section>
+
+      <footer class="storm-v16-footer">
+        <div><span class="storm-v16-note-label">CORTEX // PERSONAL LOG / UNSENT</span><p>“One shadow at the casino. Then the storm took every camera.”</p></div>
+        <div class="storm-v16-footer-status">SNOWFALL HEAVY <span>·</span> SURVEILLANCE LOST</div>
+      </footer>
+    </div>
+
+    <section id="stormDiagnostics" class="storm-v16-diagnostics hidden" role="dialog" aria-modal="true" aria-labelledby="stormDiagnosticsTitle" aria-hidden="true">
+      <div class="storm-v16-diagnostics-shade" id="stormDiagnosticsShade" aria-hidden="true"></div>
+      <div class="storm-v16-diagnostics-window">
+        <header class="storm-v16-diagnostics-header">
+          <div><span>SECURE CONSOLE // CONNECTION STATUS</span><h2 id="stormDiagnosticsTitle">NETWORK DIAGNOSTICS</h2></div>
+          <button id="stormCloseDiagnostics" type="button" aria-label="Close network diagnostics">× <span>CLOSE</span></button>
+        </header>
+        <div class="storm-v16-diagnostics-scroll">
+          <p class="storm-v16-diagnostics-intro">A citywide whiteout has silenced every surveillance relay. The last possible Tiff sighting remains unverified.</p>
+<div class="storm-status-grid" aria-label="Surveillance systems status">
         <div class="storm-system-cell"><small>ACTIVE CAMERAS</small><strong>00<span> / 05</span></strong><em>ALL FEEDS LOST</em></div>
         <div class="storm-system-cell"><small>SIGNAL STRENGTH</small><strong>0<span>%</span></strong><em>WHITEOUT INTERFERENCE</em></div>
         <div class="storm-system-cell"><small>SUBJECT TRACKING</small><strong>OFF<span>LINE</span></strong><em>NO ACTIVE POSITION</em></div>
@@ -75,9 +102,9 @@
         </section>
         <aside class="storm-cortex-note"><div class="storm-note-label">PRIVATE NOTE // CORTEX // UNSENT</div><p>“The casino camera gave me a possibility. Then the storm took everything. I cannot see the roads, the towers, or her. Not one damn feed.”</p><span>LAST STORED VISUAL: CASINO / POSSIBLE TIFF / UNCONFIRMED</span></aside>
       </div>
-
-      <footer class="storm-footer"><span>OBSERVATORY RECOVERY CACHE // INTACT</span><span>SURVEILLANCE ARRAY // SEVERED BY EXTREME WEATHER</span><span>NO LIVE TRACKING DATA AVAILABLE</span></footer>
-    </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div class="screen-grain" aria-hidden="true"></div>
