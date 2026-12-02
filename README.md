@@ -1,10 +1,18 @@
-# The Observatory // Cortex Private Vault (V15)
+# The Observatory // Cortex Private Vault (V16)
 
 A fictional interactive archive website. V8 revises **the presentation of the V6 archive** so visitors see Cortex's own files, as though they have gained access to his private recovery system. The dossiers are not a player briefing or a set of missions.
 
+## V16 — Cinematic, minimalist blackout screen
+
+- Rebuilt the V15 outage landing experience as a **single cinematic screen**. It now leads with a dramatic **“THE CITY HAS GONE DARK.”** headline, a subtle snow-covered city skyline, a cinematic single **NO SIGNAL** monitor, and just three compact telemetry readouts.
+- All five failed camera feeds, detailed network telemetry, the scrolling failure log, and **RETRY CONNECTION** are now inside a dedicated **VIEW NETWORK DIAGNOSTICS** dialog, rather than cluttering the landing screen. The dialog closes with its Close button, Escape, or the backdrop, and handles keyboard focus.
+- Reduced the size, density, and brightness of snow particles; kept blizzard haze, a distant radio mast and light interference. Added adaptive mobile layouts and reduced-motion support.
+- The storm still blocks ordinary login while active. The underlying archive, dossiers, cinematic breach, soundscape, trace jammer, and narrative history are retained for the eventual storm-recovery release.
+- Release marker is now **v16**, so visitors on earlier versions can get the existing **NEW VERSION AVAILABLE** prompt.
+
 ## V15 — Snowstorm surveillance blackout
 
-- The website now launches directly into a full-screen **SEVERE SNOWSTORM / SURVEILLANCE OFFLINE** incident screen, replacing the normal login and archive experience while this story event is active.
+- The storm outage mode replaces the normal login and archive experience while this story event is active. V16 redesigns the original dense V15 outage into a clean cinematic landing screen with on-demand diagnostics.
 - All **five** fictional camera sectors (Casino, Harmony Radio Tower, Vinewood Sign, Downtown Los Santos, Sandy Shores) show **NO SIGNAL**. Animated drifting snowfall, frosted radio-interference effects, failed-camera static, an offline radar, power/connection loss indicators and a private Cortex memo establish the winter outage atmosphere.
 - The **RETRY CONNECTION** button plays a local reconnection attempt and reports continued weather interference, without returning users to the archive. It does not consume login attempts or reset any saved state.
 - Existing dossiers, cinematic hacking, five-level Trace Jammer, audio and all older Tiff clues remain in the repository; the blackout visually obscures access but does not delete those systems. To restore the usual site, remove `storm-outage` from the `body` class in `index.html`, remove the `stormOutage` panel (and optionally the `storm.js` script), and publish a new release.
