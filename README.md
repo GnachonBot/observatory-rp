@@ -1,6 +1,16 @@
-# The Observatory // Cortex Private Vault (V14)
+# The Observatory // Cortex Private Vault (V15)
 
 A fictional interactive archive website. V8 revises **the presentation of the V6 archive** so visitors see Cortex's own files, as though they have gained access to his private recovery system. The dossiers are not a player briefing or a set of missions.
+
+## V15 — Snowstorm surveillance blackout
+
+- The website now launches directly into a full-screen **SEVERE SNOWSTORM / SURVEILLANCE OFFLINE** incident screen, replacing the normal login and archive experience while this story event is active.
+- All **five** fictional camera sectors (Casino, Harmony Radio Tower, Vinewood Sign, Downtown Los Santos, Sandy Shores) show **NO SIGNAL**. Animated drifting snowfall, frosted radio-interference effects, failed-camera static, an offline radar, power/connection loss indicators and a private Cortex memo establish the winter outage atmosphere.
+- The **RETRY CONNECTION** button plays a local reconnection attempt and reports continued weather interference, without returning users to the archive. It does not consume login attempts or reset any saved state.
+- Existing dossiers, cinematic hacking, five-level Trace Jammer, audio and all older Tiff clues remain in the repository; the blackout visually obscures access but does not delete those systems. To restore the usual site, remove `storm-outage` from the `body` class in `index.html`, remove the `stormOutage` panel (and optionally the `storm.js` script), and publish a new release.
+- The citywide surveillance animation also checks `body.storm-outage` and does not run while the outage is active.
+- `index.html` is now tagged **v15** so visitors with the V13+ update detector receive a refresh alert for this storm event.
+- **storm.js** is now an eleventh repository-root file. All snowfall, outage status, weather warnings and camera failures are fictional website effects, not real weather monitoring or real camera/network outages.
 
 ## V14 — Casino perimeter movement alert
 
@@ -83,7 +93,7 @@ A fictional interactive archive website. V8 revises **the presentation of the V6
 ## Publish on GitHub Pages
 
 1. Extract this ZIP.
-2. Upload all **ten files** to the root of your existing `observatory-rp` GitHub repository, replacing the old versions.
+2. Upload all **eleven files** to the root of your existing `observatory-rp` GitHub repository, replacing the old versions.
 3. Commit. GitHub Pages updates the published site automatically when configured to deploy from `main` / `/(root)`.
 4. If you still see the previous version, hard-refresh the page or reopen it in a private browser tab to avoid cached JavaScript.
 
