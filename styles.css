@@ -309,3 +309,103 @@ body:has(#traceLayer:not(.hidden)) .site-update-notice{visibility:hidden}
 @media(max-width:1000px){.city-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.city-feed.feed-casino{grid-column:span 2}.city-feed.feed-casino .city-feed-visual{height:160px}}
 @media(max-width:600px){.city-threat-alert{gap:9px;padding:12px}.city-threat-symbol{font-size:29px}.city-threat-copy strong{font-size:18px}.city-threat-copy span{font-size:9px}.city-threat-status{font-size:8px;padding:5px;white-space:normal;max-width:70px}.city-feed.feed-casino .city-feed-visual{height:125px}}
 @media(prefers-reduced-motion:reduce){.city-threat-alert:after,.city-threat-symbol,.city-threat-status,.city-feed.feed-casino{animation:none!important}}
+
+
+/* V15 SNOWSTORM OUTAGE — full-screen fictional weather blackout */
+body.storm-outage{background:#020609;overflow-x:hidden;color:#dce6eb}
+body.storm-outage #app,body.storm-outage .corner-console,body.storm-outage #audioControls,body.storm-outage #toast,body.storm-outage #terminalModal,body.storm-outage #gameModal,body.storm-outage #rebootLayer,body.storm-outage #breachLayer,body.storm-outage #errorOverlay,body.storm-outage #traceLayer{display:none!important}
+body.storm-outage .screen-grain,body.storm-outage .scanlines,body.storm-outage .glitch-bars{opacity:0}
+.storm-outage-layer{display:block;position:relative;isolation:isolate;min-height:100vh;width:100%;padding:24px 20px 45px;overflow:hidden;background:radial-gradient(ellipse at 74% 12%,#21303d44 0,transparent 44%),radial-gradient(ellipse at 12% 62%,#202d3a4d 0,transparent 55%),linear-gradient(125deg,#050b11,#02070b 60%,#06090b);font:12px/1.65 var(--mono);letter-spacing:.015em;color:#d4e1e7}
+.storm-outage-layer:before{position:absolute;content:"";inset:0;z-index:0;pointer-events:none;opacity:.25;background:repeating-linear-gradient(180deg,#c4eaf70d 0px,#b4e6fa0d 1px,transparent 2px,transparent 5px);animation:stormTape 9s linear infinite}
+.storm-outage-layer:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background:linear-gradient(108deg,transparent 15%,#dae8f10d 39%,transparent 57%,#dce9f011 72%,transparent 95%);animation:stormFlash 12s ease-in-out infinite}
+.storm-container{max-width:1180px;margin:auto;position:relative;z-index:4}
+.storm-snow{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;transform:translateZ(0)}
+.storm-flake{position:absolute;top:-12vh;left:var(--snow-x);display:block;width:var(--snow-size);height:var(--snow-size);background:#f2fcff;border-radius:50%;opacity:var(--snow-opacity);box-shadow:0 0 8px #e5f8ff4a;animation:stormSnowFall var(--snow-speed) linear var(--snow-delay) infinite}
+@keyframes stormSnowFall{0%{transform:translate3d(-12px,-15vh,0);opacity:0}10%{opacity:var(--snow-opacity)}90%{opacity:var(--snow-opacity)}100%{transform:translate3d(var(--snow-shift),120vh,0);opacity:0}}
+.storm-fog{position:absolute;inset:-20%;z-index:2;pointer-events:none;opacity:.68;background:radial-gradient(ellipse at 20% 35%,#9db4c51a,transparent 55%),radial-gradient(ellipse at 70% 58%,#f1f9ff0f,transparent 47%);filter:blur(44px);animation:stormFog 11s ease-in-out infinite alternate}
+.storm-signal-beam{position:absolute;top:-12%;right:4%;height:65%;width:75%;z-index:1;pointer-events:none;opacity:.22;background:conic-gradient(from 240deg at 70% 15%,transparent 0deg,#b7dbfa23 15deg,transparent 34deg);animation:stormBeam 8s ease-in-out infinite}
+.storm-vignette{position:absolute;z-index:2;pointer-events:none;inset:0;box-shadow:inset 0 0 190px 55px #010408}
+@keyframes stormFog{from{transform:translateX(-7%) scale(1.05)}to{transform:translateX(9%) scale(1.22)}}
+@keyframes stormFlash{0%,95%,100%{opacity:.55}96%{opacity:1}97%{opacity:.2}98%{opacity:.8}}
+@keyframes stormBeam{50%{opacity:.09;transform:rotate(5deg)}}
+@keyframes stormTape{to{background-position:0 180px}}
+.storm-top-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #344957;background:#071017d9;padding:14px 19px;box-shadow:inset 0 0 22px #050f14}
+.storm-identity{display:flex;gap:12px;align-items:center;color:#e2f4fb;font:700 13px var(--mono);letter-spacing:.14em}
+.storm-identity-mark{font-size:37px;color:#9fc0cc;font-weight:400;line-height:1;text-shadow:0 0 12px #f3fbff4d}
+.storm-identity small{display:block;margin-top:2px;font:9px/1.4 var(--mono);letter-spacing:.11em;color:#7899aa}
+.storm-system-status{font:10px var(--mono);letter-spacing:.1em;padding:7px 10px;white-space:nowrap;color:#ffb9af;border:1px solid #804c47;background:#281213}
+.storm-system-status i{display:inline-block;width:7px;height:7px;margin-right:6px;background:#ed7f75;border-radius:50%;box-shadow:0 0 10px #ec7260;animation:stormFailPulse 1.8s linear infinite}
+.storm-alert-line{margin-top:10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#4c211fcf;border:1px solid #975c55;color:#ffe2d7;font:10px/1.5 var(--mono);letter-spacing:.13em}
+.storm-alert-icon{font-size:17px;line-height:1;color:#ffb8a6}.storm-alert-right{margin-left:auto;opacity:.68;font-size:9px}
+.storm-hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:center;gap:14px;padding:47px 37px 42px;min-height:345px;border:1px solid #425967;border-top:0;background:radial-gradient(ellipse at 90% 30%,#243c4a73,transparent 48%),linear-gradient(125deg,#0a141ec9,#040d13df 69%,#06141bc9);position:relative;overflow:hidden}
+.storm-hero:after{position:absolute;content:"";inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 0 65%,#d7effd06 66% 67%,transparent 68%)}
+.storm-heading{position:relative;z-index:1;min-width:0}
+.storm-kicker{font:10px var(--mono);letter-spacing:.14em;color:#87b0c3}
+.storm-heading h1{font:normal clamp(45px,7vw,80px)/1.05 var(--display);letter-spacing:.055em;color:#f0f7f9;margin:13px 0 14px;text-shadow:0 0 26px #d2f1ff3b}
+.storm-heading h1 em{font-style:normal;color:#f7b2a9;animation:stormTitleFlicker 8.1s infinite}
+.storm-heading>p{color:#f0c5bc;font:700 12px/1.6 var(--mono);letter-spacing:.11em;margin:0 0 13px}
+.storm-text-block{color:#a8bdc6;font:12px/1.85 var(--mono);max-width:730px}
+.storm-text-block strong{color:#dce8ee}
+.storm-weather-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.storm-weather-chips span{border:1px solid #4c6671;background:#0b1b24;padding:7px 10px;font:9px var(--mono);color:#9fc0cd;letter-spacing:.035em}
+.storm-antenna{position:relative;height:217px;width:217px;display:grid;place-items:center}
+.storm-signal-panel{display:grid;justify-items:center;gap:8px;border-left:1px solid #49637156;padding-left:12px}
+.storm-antenna-ring{position:absolute;inset:0;border:1px solid #4d707d;border-radius:50%;animation:stormRadarSpin 13s linear infinite;border-style:dashed;box-shadow:0 0 13px #aed9e10c}
+.storm-antenna-ring:before{position:absolute;content:"";height:8px;width:8px;background:#ff9185;border-radius:50%;box-shadow:0 0 18px #f56b60;top:10px;left:50%}
+.storm-antenna-ring.r2{inset:22%;animation-direction:reverse;animation-duration:7s;opacity:.75}
+.storm-antenna-ring.r3{inset:40%;animation-duration:5s;opacity:.55}
+.storm-antenna:before,.storm-antenna:after{position:absolute;content:"";background:#63828b55}
+.storm-antenna:before{height:1px;width:100%}.storm-antenna:after{width:1px;height:100%}
+.storm-antenna-center{font:90px/1 var(--display);color:#d8877e;text-shadow:0 0 30px #c75e5673;animation:stormFailPulse 2.8s linear infinite;z-index:1}
+.storm-antenna-tag{text-align:center;font:15px/1.35 var(--mono);letter-spacing:.1em;color:#edb1aa}
+.storm-antenna-tag small{font-size:9px;letter-spacing:.06em;color:#82a2b0}
+@keyframes stormRadarSpin{to{transform:rotate(360deg)}}
+@keyframes stormFailPulse{50%{opacity:.39}}
+@keyframes stormTitleFlicker{0%,92%,95%,100%{opacity:1}93%{opacity:.25}94%{opacity:.7}}
+.storm-status-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #3b5260;border-top:0;background:#061119}
+.storm-system-cell{padding:17px 20px;border-right:1px solid #3b5260;display:grid;gap:3px}
+.storm-system-cell:last-child{border:0}
+.storm-system-cell small{font:9px var(--mono);letter-spacing:.12em;color:#839eaa}
+.storm-system-cell strong{font:normal clamp(23px,3vw,36px) var(--display);color:#e6ecee;letter-spacing:.04em}
+.storm-system-cell strong span{color:#95a7af;font:14px var(--mono)}
+.storm-system-cell em{color:#d49488;font:9px/1.5 var(--mono);letter-spacing:.06em}
+.storm-feed-section{margin-top:16px;background:#060f15;border:1px solid #415964}
+.storm-feed-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;border-bottom:1px solid #405661;background:#0d1a24;font:10px/1.5 var(--mono);letter-spacing:.11em;color:#b8ced6}
+.storm-feed-head-alarm{color:#e5a69d;animation:stormFailPulse 2.5s infinite;white-space:nowrap}
+.storm-feed-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;padding:11px}
+.storm-camera{min-width:0;border:1px solid #34505a;background:#0d151b}
+.storm-camera-preview{position:relative;height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;overflow:hidden;color:#d6e1e5;background:radial-gradient(ellipse,#263644,#07121b 65%,#071119);isolation:isolate}
+.storm-camera-preview:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,#e6faff0d 0 2px,transparent 2px 5px),repeating-linear-gradient(40deg,transparent 0px,transparent 7px,#bed2eb08 8px,#e1f1ff03 10px);z-index:0;animation:stormStatic 1.6s steps(3) infinite}
+.storm-camera-preview:after{content:"";position:absolute;inset:-30%;background:linear-gradient(0deg,transparent 40%,#d4e6f61b 48%,transparent 55%);animation:stormCamGlitch 4.2s linear infinite;z-index:0}
+.storm-camera-preview>*{z-index:1;position:relative}
+.storm-camera-preview .storm-cam-id{position:absolute;top:7px;left:8px;color:#8fadb9;font:9px var(--mono)}
+.storm-cam-symbol{font:45px/1 var(--mono);color:#a6b8c6;opacity:.8}
+.storm-camera-preview b{font:9px var(--mono);color:#f1a79d;letter-spacing:.13em}
+.storm-camera-meta{display:grid;gap:3px;min-height:79px;padding:10px}
+.storm-camera-meta strong{font:10px/1.4 var(--mono);color:#d4e1e5}
+.storm-camera-meta small{font:8px/1.4 var(--mono);color:#8ca9b7}
+.storm-camera-meta>span{font:8px/1.35 var(--mono);color:#ce897f;letter-spacing:.07em;margin-top:4px}
+@keyframes stormStatic{50%{transform:translateX(4px);opacity:.75}}
+@keyframes stormCamGlitch{0%,40%,70%,100%{transform:translateY(-70%)}42%,49%{transform:translateY(60%)}}
+.storm-bottom-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,1fr);gap:13px;margin-top:14px}
+.storm-console{border:1px solid #3b5360;background:#050e15}
+.storm-console-heading{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 16px;background:#13202a;border-bottom:1px solid #3e5460;color:#a8c9d7;font:9px/1.5 var(--mono);letter-spacing:.08em}
+.storm-console-heading i{color:#e9b8aa;font-style:normal}
+.storm-log{padding:16px;min-height:135px;max-height:176px;overflow:auto;display:grid;align-content:start;gap:7px}
+.storm-log p{margin:0;color:#adbdc6;font:10px/1.6 var(--mono);overflow-wrap:anywhere}
+.storm-log p.storm-log-error{color:#eca79f}
+.storm-reconnect{display:flex;align-items:center;justify-content:space-between;gap:11px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid #3f5360;background:#0b161f}
+.storm-reconnect button{background:#213540;border:1px solid #7095a6;color:#e9f4f8;padding:11px 14px;min-height:43px;font:10px var(--mono);letter-spacing:.09em}
+.storm-reconnect button:hover,.storm-reconnect button:focus-visible{background:#314e5c;border-color:#a9d0e2}
+.storm-reconnect button:disabled{opacity:.55;cursor:wait}
+.storm-reconnect span{font:9px/1.45 var(--mono);color:#95a8b2}
+.storm-cortex-note{background:linear-gradient(140deg,#17242d,#0b131a);border:1px solid #49616d;box-shadow:inset 3px 0 0 #627a84;padding:19px 20px}
+.storm-note-label{color:#a1bbcb;font:10px var(--mono);letter-spacing:.11em}
+.storm-cortex-note p{color:#d5e1e3;font:italic 18px/1.65 var(--display);margin:17px 0 21px}
+.storm-cortex-note>span{display:block;color:#c69e94;font:9px/1.7 var(--mono);letter-spacing:.07em;border-top:1px solid #4d5e68;padding-top:13px}
+.storm-footer{display:flex;gap:10px 20px;justify-content:space-between;flex-wrap:wrap;margin-top:17px;padding:12px 3px;color:#6f929f;font:9px/1.6 var(--mono);letter-spacing:.1em}
+body.storm-outage .site-update-notice{z-index:220}
+@media(max-width:1080px){.storm-feed-list{grid-template-columns:repeat(3,minmax(0,1fr))}.storm-camera-preview{height:138px}}
+@media(max-width:760px){.storm-outage-layer{padding:12px 10px 35px}.storm-top-bar{padding:11px}.storm-hero{grid-template-columns:1fr;padding:27px 20px}.storm-signal-panel{display:none}.storm-heading h1{font-size:clamp(43px,8vw,66px)}.storm-status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.storm-system-cell:nth-child(2){border-right:0}.storm-system-cell:nth-child(-n+2){border-bottom:1px solid #3b5260}.storm-feed-list{grid-template-columns:repeat(2,minmax(0,1fr))}.storm-bottom-grid{grid-template-columns:1fr}.storm-alert-right{display:none}}
+@media(max-width:440px){.storm-identity{font-size:11px}.storm-identity-mark{font-size:25px}.storm-identity small{font-size:7px}.storm-system-status{font-size:8px;padding:6px}.storm-alert-line{font-size:9px;gap:6px}.storm-hero{padding:25px 15px}.storm-heading h1{font-size:clamp(39px,11vw,55px)}.storm-kicker{font-size:8px}.storm-heading>p{font-size:10px}.storm-text-block{font-size:11px}.storm-system-cell{padding:13px}.storm-system-cell strong{font-size:25px}.storm-feed-heading{font-size:8px;padding:10px}.storm-feed-head-alarm{font-size:8px}.storm-feed-list{gap:7px;padding:7px}.storm-camera-preview{height:105px}.storm-camera-meta{padding:8px;min-height:86px}.storm-camera-meta strong{font-size:9px}.storm-camera-meta small,.storm-camera-meta>span{font-size:7px}.storm-cortex-note p{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.storm-flake,.storm-outage-layer:before,.storm-outage-layer:after,.storm-fog,.storm-signal-beam,.storm-antenna-ring,.storm-antenna-center,.storm-heading h1 em,.storm-system-status i,.storm-feed-head-alarm,.storm-camera-preview:before,.storm-camera-preview:after{animation:none!important}}
