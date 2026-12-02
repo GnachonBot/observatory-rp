@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050505">
-  <meta name="observatory-release" content="v14">
+  <meta name="observatory-release" content="v15">
   <meta name="description" content="The Observatory classified intelligence archive and recovery gateway.">
-  <title>THE OBSERVATORY // ACCESS</title>
-  <link rel="stylesheet" href="styles.css?v=14">
+  <title>THE OBSERVATORY // SURVEILLANCE OFFLINE</title>
+  <link rel="stylesheet" href="styles.css?v=15">
   <script defer src="data.js?v=14"></script>
   <script defer src="archive.js?v=14"></script>
   <script defer src="audio.js?v=12"></script>
@@ -15,8 +15,71 @@
   <script defer src="breach.js?v=12"></script>
   <script defer src="surveillance.js?v=14"></script>
   <script defer src="release-check.js?v=13"></script>
+  <script defer src="storm.js?v=15"></script>
 </head>
-<body>
+<body class="storm-outage">
+  <main id="stormOutage" class="storm-outage-layer" aria-labelledby="stormTitle">
+    <div id="stormSnow" class="storm-snow" aria-hidden="true"></div>
+    <div class="storm-fog" aria-hidden="true"></div>
+    <div class="storm-signal-beam" aria-hidden="true"></div>
+    <div class="storm-vignette" aria-hidden="true"></div>
+    <div class="storm-container">
+      <div class="storm-top-bar">
+        <div class="storm-identity"><span class="storm-identity-mark">◈</span><span>THE OBSERVATORY <small>CORTEX // PRIVATE SURVEILLANCE NETWORK</small></span></div>
+        <div class="storm-system-status"><i></i> GRID STATUS: OFFLINE</div>
+      </div>
+
+      <div class="storm-alert-line"><span class="storm-alert-icon">⚠</span><span>SEVERE WEATHER ALERT // BLIZZARD CONDITIONS</span><span class="storm-alert-right">EMERGENCY PROTOCOL 09</span></div>
+
+      <div class="storm-hero">
+        <div class="storm-heading">
+          <span class="storm-kicker">SYSTEM FAULT 0xFROST // CONNECTION LOST</span>
+          <h1 id="stormTitle">SURVEILLANCE<br><em>OFFLINE.</em></h1>
+          <p>HEAVY SNOWSTORMS HAVE SEVERED THE CITY'S CAMERA NETWORK.</p>
+          <div class="storm-text-block">The Observatory cannot reach its surveillance relays. Radio interference, power failures and extreme snowfall have cut off all visual tracking. <strong>Cortex has lost the city.</strong></div>
+          <div class="storm-weather-chips"><span>◉ WEATHER: SEVERE</span><span>↯ UPLINKS: FAILED</span><span>◎ VISUAL ID: UNAVAILABLE</span></div>
+        </div>
+        <div class="storm-signal-panel" aria-hidden="true">
+          <div class="storm-antenna"><div class="storm-antenna-ring r1"></div><div class="storm-antenna-ring r2"></div><div class="storm-antenna-ring r3"></div><div class="storm-antenna-center">×</div></div>
+          <div class="storm-antenna-tag">NO SIGNAL<br><small>RADIO / OPTICAL / MIB LINK</small></div>
+        </div>
+      </div>
+
+      <div class="storm-status-grid" aria-label="Surveillance systems status">
+        <div class="storm-system-cell"><small>ACTIVE CAMERAS</small><strong>00<span> / 05</span></strong><em>ALL FEEDS LOST</em></div>
+        <div class="storm-system-cell"><small>SIGNAL STRENGTH</small><strong>0<span>%</span></strong><em>WHITEOUT INTERFERENCE</em></div>
+        <div class="storm-system-cell"><small>SUBJECT TRACKING</small><strong>OFF<span>LINE</span></strong><em>NO ACTIVE POSITION</em></div>
+        <div class="storm-system-cell"><small>RESTORATION</small><strong>UNK<span>NOWN</span></strong><em>AWAITING WEATHER CLEARANCE</em></div>
+      </div>
+
+      <section class="storm-feed-section" aria-label="Camera network diagnostics">
+        <div class="storm-feed-heading"><span>◈ CITY SURVEILLANCE GRID / CAMERA LINK STATUS</span><span class="storm-feed-head-alarm">● ALL CHANNELS LOST</span></div>
+        <div class="storm-feed-list">
+          <div class="storm-camera"><div class="storm-camera-preview"><span class="storm-cam-id">CAM_03</span><span class="storm-cam-symbol">⌁</span><b>NO SIGNAL</b></div><div class="storm-camera-meta"><strong>CASINO PERIMETER</strong><small>PRIOR VISUAL ALERT / UNCONFIRMED</small><span>CAMERA UNREACHABLE</span></div></div>
+          <div class="storm-camera"><div class="storm-camera-preview"><span class="storm-cam-id">CAM_01</span><span class="storm-cam-symbol">⌁</span><b>NO SIGNAL</b></div><div class="storm-camera-meta"><strong>HARMONY RADIO TOWER</strong><small>LAST SIGNAL INTERCEPT</small><span>UPLINK DISCONNECTED</span></div></div>
+          <div class="storm-camera"><div class="storm-camera-preview"><span class="storm-cam-id">CAM_07</span><span class="storm-cam-symbol">⌁</span><b>NO SIGNAL</b></div><div class="storm-camera-meta"><strong>VINEWOOD SIGN</strong><small>OLDER SIGNAL INTERCEPT</small><span>FEED LOST</span></div></div>
+          <div class="storm-camera"><div class="storm-camera-preview"><span class="storm-cam-id">CAM_12</span><span class="storm-cam-symbol">⌁</span><b>NO SIGNAL</b></div><div class="storm-camera-meta"><strong>DOWNTOWN L.S.</strong><small>OPTICAL CORRELATION NODE</small><span>CAMERA UNREACHABLE</span></div></div>
+          <div class="storm-camera"><div class="storm-camera-preview"><span class="storm-cam-id">CAM_18</span><span class="storm-cam-symbol">⌁</span><b>NO SIGNAL</b></div><div class="storm-camera-meta"><strong>SANDY SHORES</strong><small>BLAINE COUNTY NODE</small><span>BACKHAUL DOWN</span></div></div>
+        </div>
+      </section>
+
+      <div class="storm-bottom-grid">
+        <section class="storm-console" aria-label="Outage diagnostic log">
+          <div class="storm-console-heading"><span>&gt;_ WEATHER INTERRUPTION / DIAGNOSTICS</span><i>LIVE SYSTEM OUTPUT</i></div>
+          <div id="stormConnectionLog" class="storm-log" aria-live="off">
+            <p>&gt; [WX-ALERT] SEVERE SNOW STORM / GRID DISRUPTION</p>
+            <p>&gt; [CAMERA-NET] 05 / 05 SURVEILLANCE FEEDS LOST</p>
+            <p class="storm-log-error">&gt; [CORTEX] SEARCH ABORTED // ALL VISUAL TARGETING OFFLINE</p>
+          </div>
+          <div class="storm-reconnect"><button id="stormRetryConnection" type="button">↻ RETRY CONNECTION</button><span id="stormRetryStatus">NO ETA // MANUAL RECONNECTION AVAILABLE</span></div>
+        </section>
+        <aside class="storm-cortex-note"><div class="storm-note-label">PRIVATE NOTE // CORTEX // UNSENT</div><p>“The casino camera gave me a possibility. Then the storm took everything. I cannot see the roads, the towers, or her. Not one damn feed.”</p><span>LAST STORED VISUAL: CASINO / POSSIBLE TIFF / UNCONFIRMED</span></aside>
+      </div>
+
+      <footer class="storm-footer"><span>OBSERVATORY RECOVERY CACHE // INTACT</span><span>SURVEILLANCE ARRAY // SEVERED BY EXTREME WEATHER</span><span>NO LIVE TRACKING DATA AVAILABLE</span></footer>
+    </div>
+  </main>
+
   <div class="screen-grain" aria-hidden="true"></div>
   <div class="scanlines" aria-hidden="true"></div>
   <div class="glitch-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
