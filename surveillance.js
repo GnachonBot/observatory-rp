@@ -35,7 +35,9 @@
   let pulseTimeout = 0;
 
   function inArchive() {
-    return !archive.classList.contains('hidden')
+    // The weather blackout overrides the fictional camera array.
+    return !document.body.classList.contains('storm-outage')
+      && !archive.classList.contains('hidden')
       && !document.hidden
       && (!traceLayer || traceLayer.classList.contains('hidden'));
   }
